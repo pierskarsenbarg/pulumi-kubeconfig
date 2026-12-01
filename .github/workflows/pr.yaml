@@ -31,7 +31,7 @@ jobs:
       - name: Check Pulumi CLI version
         run: pulumi version
       - name: Install pulumictl
-        uses: jaxxstorm/action-install-gh-release@v3.0.0
+        uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: pulumi/pulumictl
       - name: Install Task
@@ -80,7 +80,7 @@ jobs:
       - name: Check Pulumi CLI version
         run: pulumi version
       - name: Install pulumictl
-        uses: jaxxstorm/action-install-gh-release@v3.0.0
+        uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: pulumi/pulumictl
       - if: matrix.language == 'nodejs' 
